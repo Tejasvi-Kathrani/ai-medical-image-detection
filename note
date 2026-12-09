@@ -1,0 +1,2 @@
+install required library
+!pip install -q huggingface_hub pillow tqdm pandas
