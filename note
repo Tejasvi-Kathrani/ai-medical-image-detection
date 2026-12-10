@@ -1,2 +1,7 @@
 install required library
 !pip install -q huggingface_hub pillow tqdm pandas
+
+-----------\
+git add -A
+git commit -m "Updated project"
+git push origin main
